@@ -710,7 +710,7 @@
               h4.d-inline.mb-0.me-1 Video:
               span.par Trazo de prendas inferiores – pantalón
             .col-sm-auto.pe-lg-4
-              a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=oBsuCQmODcc&t=1361s" target="_blank")
+              a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=66Xxzz4HlTo" target="_blank")
                 span Abrir video
                 i.fas.fa-file-video
 
@@ -1161,7 +1161,7 @@
               .tarjeta.bg-white.p-4.p-lg-5.h-100
                 TarjetaAudio.color-acento-botones.mb-0(
                 texto="Pódcast: El tejido también decide el patrón"
-                :audio="require_src('@/assets/actividad/audio/end-game-success.mp3')"
+                :audio="require_src('@/assets/actividad/audio/CF2-52450490-Patronaje_de_ropa_interior_femenina.mp3')"
               ).mb-4
                 p.mb-0 Para comprender cómo el comportamiento del tejido influye en las decisiones de ajuste y reducción del patrón, escuche el siguiente pódcast.
 

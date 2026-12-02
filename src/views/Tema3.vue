@@ -170,7 +170,7 @@
               h4.d-inline.mb-0.me-1 Video:
               span.par Despiece de planos
             .col-sm-auto.pe-lg-4
-              a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=u0eiVcJAldI" target="_blank")
+              a.boton.color-acento-botones(href="https://youtu.be/YeoqLHtgNfY" target="_blank")
                 span Abrir video
                 i.fas.fa-file-video
 

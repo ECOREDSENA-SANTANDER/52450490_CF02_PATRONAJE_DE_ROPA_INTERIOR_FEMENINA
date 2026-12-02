@@ -36,7 +36,7 @@
               h4.d-inline.mb-0.me-1 Video:
               span.par Porcentajes de elongación
             .col-sm-auto.pe-lg-4
-              a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=LXZNb2YrW1g" target="_blank")
+              a.boton.color-acento-botones(href="https://youtu.be/joj0hecNhJA" target="_blank")
                 span Abrir video
                 i.fas.fa-file-video
 
@@ -132,7 +132,7 @@
                 .col-lg-6
                   .row
                     .col-auto.mb-4
-                      a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=xnuswTHVQj4&t=17s" target="_blank")
+                      a.boton.color-acento-botones(href="https://youtu.be/j-OKsyAFNF8" target="_blank")
                         span Abrir video
                         i.fas.fa-file-video
                     .col.d-flex.my-3
@@ -140,7 +140,7 @@
                 .col-lg-6
                   .row
                     .col-auto.mb-4
-                      a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=JPTDLLvEdKc" target="_blank")
+                      a.boton.color-acento-botones(href="https://youtu.be/WeJhMlhJBZU" target="_blank")
                         span Abrir video
                         i.fas.fa-file-video
                     .col.d-flex.my-3
@@ -149,7 +149,7 @@
                 .col-lg-6
                   .row
                     .col-auto.mb-4
-                      a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=c4C-WexLvu0" target="_blank")
+                      a.boton.color-acento-botones(href="https://youtu.be/WsB6uiv7I4I" target="_blank")
                         span Abrir video
                         i.fas.fa-file-video
                     .col.d-flex.my-3
@@ -166,7 +166,7 @@
                 .col-lg-6
                   .row
                     .col-auto.mb-4
-                      a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=_zpSel3uYPU" target="_blank")
+                      a.boton.color-acento-botones(href="https://youtu.be/SX1S1pvPgTY" target="_blank")
                         span Abrir video
                         i.fas.fa-file-video
                     .col.d-flex.my-3
@@ -300,7 +300,7 @@
                 .col-lg-6
                   .row
                     .col-auto.mb-4
-                      a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=2yBXPB4JAuk&t=10s" target="_blank")
+                      a.boton.color-acento-botones(href="https://youtu.be/Rr-ENivCSHc" target="_blank")
                         span Abrir video
                         i.fas.fa-file-video
                     .col.d-flex.my-3
@@ -308,7 +308,7 @@
                 .col-lg-6
                   .row
                     .col-auto.mb-4
-                      a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=wzl2ES_nGLk" target="_blank")
+                      a.boton.color-acento-botones(href="https://youtu.be/lVkpm6o-DR0" target="_blank")
                         span Abrir video
                         i.fas.fa-file-video
                     .col.d-flex.my-3
@@ -317,7 +317,7 @@
                 .col-lg-6
                   .row
                     .col-auto.mb-4
-                      a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=oGAPSdKbmE0" target="_blank")
+                      a.boton.color-acento-botones(href="https://youtu.be/tNJwORMmBZI" target="_blank")
                         span Abrir video
                         i.fas.fa-file-video
                     .col.d-flex.my-3
@@ -325,7 +325,7 @@
                 .col-lg-6
                   .row
                     .col-auto.mb-4
-                      a.boton.color-acento-botones(href="https://www.youtube.com/watch?v=m2Fs4_FwmoE&t=1s" target="_blank")
+                      a.boton.color-acento-botones(href="https://youtu.be/TYjDS0QAiYw" target="_blank")
                         span Abrir video
                         i.fas.fa-file-video
                     .col.d-flex.my-3
